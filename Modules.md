@@ -10,5 +10,6 @@ This page contains a list of all active modules in Skymode4.
 |Filter|Only lets though items of the same type as the first slot|Wilux|
 |Graves|Spawns a grave with your items in it when you die|Misode|
 |Heart Canisters|Pricey canisters that increase your health when carried|Sparks and SpiderRobotMan|
+|Trapped Signs|Craft trapped signs which, when right-clicked, give off a redstone signal|Fyid|
 |Twerking|Bonemeals saplings when you sneak near them|Misode|
 |Vertical Rails|Use ladders as vertical minecart tracks|Sparks and Siberian Hat|
