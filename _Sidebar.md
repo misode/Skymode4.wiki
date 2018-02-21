@@ -9,7 +9,7 @@
 
 ### Stone Age
 * Crusher
-* Cobblestone Generator
+* [Cobblestone Generator](Cobblestone-Generator)
 * [Fans](Fans)
 
 ### Metal Age
