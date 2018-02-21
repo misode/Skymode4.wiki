@@ -3,8 +3,8 @@
 * [Modules](Modules)
 
 ### Wooden Age
-* Graves
-* Twerking
+* [Graves](Graves)
+* [Twerking](Twerking)
 * [Barrels](Barrels)
 
 ### Stone Age
