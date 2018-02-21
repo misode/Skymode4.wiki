@@ -4,7 +4,7 @@ The tool forge is an advanced crafting table, allowing you to craft a [wrench](W
 
 |Ingredients|Recipe|
 |-----------|------|
-|8 Seared Bricks <br> 1 Crafting Table|![tool_forge_recipe](https://i.imgur.com/2xL7JGj.png)|
+|4 Iron Ingots <br> 4 Seared Bricks <br> 1 Crafting Table|![tool_forge_recipe](https://i.imgur.com/2Wub9pe.png)|
 
 ## Usage
 
