@@ -1,6 +1,8 @@
-### [Home](Home)
+### Skymode4
+* [Home](Home)
+* [Module list](Modules)
 
-### [Modules](modules)
+### Modules
 * [Barrels](Barrels)
 * Better Armor Stands
 * Cobblestone Generator
