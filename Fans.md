@@ -14,6 +14,6 @@ To remove a fan, break it using a pickaxe or with a [wrench](https://github.com/
 
 ## Technical
 
-The fan uses `light_gray_glazed_terracotta` as item. When placed it is converted to a dropper.
+The fan uses `light_gray_glazed_terracotta` as item. When placed it is converted to a dropper and an armor stand with the `fan` tag is summoned.
 
 The main clock is 20Hz. It runs 2 commands and an additional 8 commands per loaded fan.
