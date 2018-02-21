@@ -1,21 +1,19 @@
 ### Skymode4
 * [Home](Home)
-* [Module list](Modules)
+* [Modules](Modules)
 
-### Modules
-* [Barrels](Barrels)
-* Better Armor Stands
-* Cobblestone Generator
-* Crusher
-* Ender Hoppers
-* [Fans](Fans)
-* Filter
+### Wooden Age
 * Graves
-* Heart Canisters
-* Sweathearts
-* Trapped Signs
-* [Tool Forge](Tool-Forge)
 * Twerking
-* Vertical Rails
+* [Barrels](Barrels)
+
+### Stone Age
+* Crusher
+* Cobblestone Generator
+* [Fans](Fans)
+
+### Metal Age
+* Filter
+* [Tool Forge](Tool-Forge)
 
 ![Skymode4 Logo](http://misode.net/images/skymode4_icon.png)
