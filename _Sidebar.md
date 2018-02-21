@@ -1,6 +1,6 @@
-## [Home](Home)
+### [Home](Home)
 
-## [Modules](modules)
+### [Modules](modules)
 * [Barrels](Barrels)
 * Better Armor Stands
 * Cobblestone Generator
