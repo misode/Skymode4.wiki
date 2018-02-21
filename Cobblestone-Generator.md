@@ -8,6 +8,7 @@ Cobblestone generators provide a continuous supply of cobblestone.
 
 ## Usage
 After placing a cobblestone generator, it immediately starts to collect cobblestone. The items can be pulled out using a hopper
+
 Remove a cobblestone generator by breaking it using a pickaxe or by left-clicking a [wrench](https://github.com/misode/Skymode4/wiki/Wrench).
 
 ## Technical details
