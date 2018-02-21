@@ -8,7 +8,7 @@
 * [Barrels](Barrels)
 
 ### Stone Age
-* Crusher
+* [Crusher](Crusher)
 * [Cobblestone Generator](Cobblestone-Generator)
 * [Fans](Fans)
 
