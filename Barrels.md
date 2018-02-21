@@ -12,6 +12,8 @@ Barrels is a complex module that allows the obtaining of multiple basic resource
 ## Usage
 To add materials to a barrel, throw them on top. To take items out, left click the top. Depending on the type of barrel and the material currently in it, you are able to add certain items or remove them. Some items can also be taken out using a hopper.
 
+Destroy a barrel by left-clicking a [wrench](https://github.com/misode/Skymode4/wiki/Wrench).
+
 ### Composting
 Add any natural item in a wooden or stone barrel. When 8 items have been added, the barrel is full and it will slowly convert into 8 dirt. Stone barrels compost twice as fast.
 
