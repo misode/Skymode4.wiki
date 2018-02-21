@@ -4,7 +4,7 @@ Cobblestone generators provide a continuous supply of cobblestone.
 
 |Ingredients|Recipe|
 |-----------|------|
-|6 Cobblestone <br> 1 Water Bucket <br> 1 Lava Bucket <br> 1 Iron Pickaxe|![cobble_gen_recipe](https://i.imgur.com/2xL7JGj.png)|
+|6 Cobblestone <br> 1 Water Bucket <br> 1 Lava Bucket <br> 1 Iron Pickaxe|![cobble_gen_recipe](https://i.imgur.com/NMaT5dk.png)|
 
 ## Usage
 After placing a cobblestone generator, it immediately starts to collect cobblestone. The items can be pulled out using a hopper
