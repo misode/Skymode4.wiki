@@ -1,4 +1,4 @@
-List of people would should be given credit for their work that is used in this pack. If you are one of these people and want to add a link, please contact me.
+List of people that should be given credit for their work used in this pack. If you are one of these people and want to add a link, please contact me.
 
 |Name          |Work                     |Links  |
 |--------------|-------------------------|-------|
