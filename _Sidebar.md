@@ -1,6 +1,7 @@
 ## Skymode4
 * [Home](Home)
 * [Modules](Modules)
+* [Credits](Credits)
 
 ### Wooden Age
 * [Graves](Graves)
