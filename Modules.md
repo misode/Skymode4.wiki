@@ -8,6 +8,7 @@ This page contains a list of all active modules in Skymode4.
 |[Crusher](Crusher)|Cobblestone to gravel, gravel to sand and get loot|Misode|
 |Ender Hoppers|Create special hoppers that teleport nearby items to them|Elemend|
 |[Fans](Fans)|Simple block to push mobs away|Misode|
+|[Farming Station](Farming-Station)|Automatically farm crops|Misode|
 |[Filter](Filter)|Only lets though items of the same type as the first slot|Wilux|
 |Graves|Spawns a grave with your items in it when you die|Misode|
 |Heart Canisters|Pricey canisters that increase your health when carried|Sparks and SpiderRobotMan|
