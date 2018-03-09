@@ -14,7 +14,12 @@
 * [Fans](Fans)
 
 ### Metal Age
-* [Farming Station](Farming-Station)
 * [Filter](Filter)
 * [Tool Forge](Tool-Forge)
 * [Wrench](Wrench)
+
+### Age Of Machines
+* [Stirling Generator](Stirling-Generator)
+* [Electric Furnace](Electric-Furnace)
+* [Capacitor Bank](Capacitor-Bank)
+* [Farming Station](Farming-Station)
