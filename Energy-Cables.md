@@ -20,3 +20,4 @@ The energy cable uses `structure_void` as item. When placed it is converted to `
 
 ## Gallery
 ![energy_cable_farming_station](https://i.imgur.com/i40Hiw4.png)
+![energy_cable_electric_furnace](https://i.imgur.com/drONv0G.png)
