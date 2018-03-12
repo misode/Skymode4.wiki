@@ -17,3 +17,6 @@ The energy cable uses `structure_void` as item. When placed it is converted to `
 |Clocks                    |20Hz  |1.25Hz|
 |--------------------------|------|------|
 |Commands run              |4     |3     |
+
+## Gallery
+![energy_cable_farming_station](https://i.imgur.com/i40Hiw4.png)
