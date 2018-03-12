@@ -23,3 +23,4 @@
 * [Electric Furnace](Electric-Furnace)
 * [Capacitor Bank](Capacitor-Bank)
 * [Farming Station](Farming-Station)
+* [Energy Cables](Energy-Cables)
