@@ -27,10 +27,14 @@ Add cobblestone in a wooden or stone barrel and place a [heat source](#Heat-Sour
 Add water or lava by placing them above. Remove it by dropping an empty bucket on top. The bucket will be filled with the corresponding fluid.
 
 ### Ores
-Add iron ore, gold ore, or an [ore chunk](Ore-Chunk) in a seared barrel and place a [heat source](#Heat-Source) below the barrel. The ore will slowly convert to the hot variant, and then to the molten variant. When the metal is in its molten state it can be poured out into another seared barrel or seared casting table using the drain. More on this in the [Alloys](#Alloys) section.
+Add iron ore, gold ore, or an [ore chunk](Ore-Chunk) in a seared barrel and place a [heat source](#Heat-Source) below the barrel. The ore will slowly convert to the hot variant, and then to the molten variant. When the metal is in its molten state it can be poured out into another seared barrel or seared casting table using the drain.
+
+### Alloys
+Alloys can be made by combining different metals together in a seared barrel. Alloys have usually better qualities. There are currently three alloys implemented. Bronze can be made with tin and copper, brass is made with zinc and copper and steel is made by adding a coal item to molten iron
 
 ### Molds
 Throw a stone tool part on a seared casting table. It will now display the tool part in the casting table. To make a mold pour some gold from a seared barrel onto the casting table. The stone tool part will be destroyed when making a mold. You can remove and add molds after making them.
+Pour metal
 
 ## Technical details
 The wooden barrel uses `white_glazed_terracotta` as item, the stone barrel `magenta_glazed_terracotta`, the seared barrel `light_blue_glazed_terracotta` and the seared casting table `yellow_glazed_terracotta`. When placed it is converted to a barrier block and an armor stand with the `barrel` tag is summoned. Every barrel type also has its own tag: `barrelWooden`, `barrelStone`, `barrelSeared` and `barrelCast`
