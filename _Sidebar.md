@@ -6,14 +6,16 @@
 ### Wooden Age
 * [Graves](Graves)
 * [Twerking](Twerking)
-* [Barrels](Barrels)
+* [Wooden Barrel](Barrels)
 
 ### Stone Age
 * [Crusher](Crusher)
+* [Stone Barrel](Barrels)
 * [Cobblestone Generator](Cobblestone-Generator)
 * [Fans](Fans)
 
 ### Metal Age
+* [Seared Barrel](Barrels)
 * [Filter](Filter)
 * [Tool Forge](Tool-Forge)
 * [Wrench](Wrench)
