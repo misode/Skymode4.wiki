@@ -34,7 +34,6 @@ Alloys can be made by combining different metals together in a seared barrel. Al
 
 ### Molds
 Throw a stone tool part on a seared casting table. It will now display the tool part in the casting table. To make a mold pour some gold from a seared barrel onto the casting table. The stone tool part will be destroyed when making a mold. You can remove and add molds after making them.
-Pour metal
 
 ## Technical details
 The wooden barrel uses `white_glazed_terracotta` as item, the stone barrel `magenta_glazed_terracotta`, the seared barrel `light_blue_glazed_terracotta` and the seared casting table `yellow_glazed_terracotta`. When placed it is converted to a barrier block and an armor stand with the `barrel` tag is summoned. Every barrel type also has its own tag: `barrelWooden`, `barrelStone`, `barrelSeared` and `barrelCast`
