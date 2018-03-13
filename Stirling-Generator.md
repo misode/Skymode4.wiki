@@ -12,7 +12,7 @@ After placing a stirling generator and giving it fuel, it will produce energy. I
 Remove a stirling generator by breaking it using a pickaxe or by left-clicking a [wrench](https://github.com/misode/Skymode4/wiki/Wrench).
 
 ## Technical details
-The cobblestone generator uses `blue_glazed_terracotta` as item. When placed it is converted to a furnace and an armor stand with the `stirlingGenerator` tag is summoned.
+The stirling generator uses `blue_glazed_terracotta` as item. When placed it is converted to a furnace and an armor stand with the `stirlingGenerator` tag is summoned.
 
 |Clocks                    |20Hz  |1.25Hz|
 |--------------------------|------|------|
