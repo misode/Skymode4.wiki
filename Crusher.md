@@ -37,11 +37,11 @@ Destroy a crusher by breaking it using a pickaxe or by left-clicking a [wrench](
 |Item             |Chance|Amount|
 |-----------------|------|------|
 |Sand             |100%  |1-2   |
-|Flint            |10%   |1     |
-|Iron Ore         |10%   |1     |
-|[Copper Ore Chunk](Ore-Chunk#Copper)|10%   |1     |
-|[Tin Ore Chunk](Ore-Chunk#Tin)|10%   |1     |
-|[Zinc Ore Chunk](Ore-Chunk#Zinc)|10%   |1     |
+|Flint            |20%   |1     |
+|Iron Ore         |4%    |1     |
+|[Copper Ore Chunk](Ore-Chunk#Copper)|4%    |1     |
+|[Tin Ore Chunk](Ore-Chunk#Tin)      |4%    |1     |
+|[Zinc Ore Chunk](Ore-Chunk#Zinc)    |4%    |1     |
 
 ### Sand
 |Item             |Chance|Amount|
@@ -49,7 +49,7 @@ Destroy a crusher by breaking it using a pickaxe or by left-clicking a [wrench](
 |Bone             |20%   |1     |
 |Gold Ore         |20%   |1     |
 |Clay Ball        |20%   |1     |
-|Glowstone Dust   |20%   |1     |
+|Coal             |20%   |1     |
 |Redstone         |20%   |1     |
 
 ### Log
