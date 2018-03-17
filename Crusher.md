@@ -46,11 +46,11 @@ Destroy a crusher by breaking it using a pickaxe or by left-clicking a [wrench](
 ### Sand
 |Item             |Chance|Amount|
 |-----------------|------|------|
-|Bone             |20%   |1     |
-|Gold Ore         |20%   |1     |
-|Clay Ball        |20%   |1     |
-|Coal             |20%   |1     |
-|Redstone         |20%   |1     |
+|Bone             |24%   |1     |
+|Gold Ore         |24%   |1     |
+|Clay Ball        |24%   |1     |
+|Coal             |4%    |1     |
+|Redstone         |24%   |1     |
 
 ### Log
 |Item             |Chance|Amount|
