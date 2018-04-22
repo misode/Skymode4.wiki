@@ -30,7 +30,7 @@ Add water or lava by placing them above. Remove it by dropping an empty bucket o
 Add iron ore, gold ore, or an [ore chunk](Ore-Chunk) in a seared barrel and place a [heat source](#Heat-Source) below the barrel. The ore will slowly convert to the hot variant, and then to the molten variant. When the metal is in its molten state it can be poured out into another seared barrel or seared casting table using the drain.
 
 ### Alloys
-Alloys can be made by combining different metals together in a seared barrel. Alloys have usually better qualities. There are currently three alloys implemented. Bronze can be made with tin and copper, brass is made with zinc and copper and steel is made by adding a coal item to molten iron
+Alloys can be made by combining different metals together in a seared barrel. Alloys have usually better qualities. There are currently three alloys implemented. Bronze can be made with tin and copper, brass is made with zinc and copper and steel is made by adding [coal dust](Crusher#Coal) to molten iron
 
 ### Molds
 Throw a stone tool part on a seared casting table. It will now display the tool part in the casting table. To make a mold pour some gold from a seared barrel onto the casting table. The stone tool part will be destroyed when making a mold. You can remove and add molds after making them.
