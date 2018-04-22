@@ -58,6 +58,11 @@ Destroy a crusher by breaking it using a pickaxe or by left-clicking a [wrench](
 |Stick            |100%  |0-2   |
 |Dirt             |100%  |0-2   |
 
+### Coal
+|Item             |Chance|Amount|
+|-----------------|------|------|
+|Coal Dust        |100%  |1-2   |
+
 ## Technical details
 The crusher uses `orange_glazed_terracotta` as item. When placed it is converted to a hopper and an armor stand with the `crusher` tag is summoned.
 
