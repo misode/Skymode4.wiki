@@ -15,6 +15,7 @@
 * [Fans](Fans)
 
 ### Metal Age
+* [Stone Parts](Stone-Parts)
 * [Seared Barrel](Barrels)
 * [Filter](Filter)
 * [Tool Forge](Tool-Forge)
