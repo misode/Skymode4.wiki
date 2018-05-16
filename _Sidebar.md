@@ -19,6 +19,7 @@
 * [Seared Barrel](Barrels)
 * [Filter](Filter)
 * [Tool Forge](Tool-Forge)
+* [Xp Obelisk](Xp-Obelisk)
 * [Wrench](Wrench)
 
 ### Age Of Machines
