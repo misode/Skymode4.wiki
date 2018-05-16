@@ -24,6 +24,7 @@
 
 ### Age Of Machines
 * [Stirling Generator](Stirling-Generator)
+* [Solar Panel](Solar-Panel)
 * [Electric Furnace](Electric-Furnace)
 * [Capacitor Bank](Capacitor-Bank)
 * [Farming Station](Farming-Station)
