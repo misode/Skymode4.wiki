@@ -1,4 +1,4 @@
-The ender hopper is a type of hopper that will suck up items around it. Very useful in farms.
+The ender hopper is a type of hopper that will suck up items around it. They are very useful in making farms.
 
 ## Obtaining
 
@@ -13,7 +13,7 @@ To remove an ender hopper, break it using a pickaxe or by left-clicking a [wrenc
 
 ## Technical details
 
-The ender hopper uses `dark_prismarine` as item. When placed it is converted to a player head and an armor stand with the `xpCollector` tag is summoned.
+The ender hopper uses `purple_glazed_terracotta` as item. When placed it is converted to a hopper and an armor stand with the `enderHopper` tag is summoned.
 
 |Clocks                     |1.25Hz|20Hz  |
 |---------------------------|------|------|
