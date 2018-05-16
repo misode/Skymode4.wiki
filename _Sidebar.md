@@ -18,6 +18,7 @@
 * [Stone Parts](Stone-Parts)
 * [Seared Barrel](Barrels)
 * [Filter](Filter)
+* [Ender Hopper](Ender-Hopper)
 * [Tool Forge](Tool-Forge)
 * [Xp Obelisk](Xp-Obelisk)
 * [Wrench](Wrench)
