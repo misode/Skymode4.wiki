@@ -30,6 +30,6 @@
 * [Energy Cables](Energy-Cables)
 
 ### Mythic Age 
-#### [In Development]
+**In Development**
 * [Mythic Core](Mythic-Core)
 * [Mythic Crystals](Mythic-Crystals)
