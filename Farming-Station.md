@@ -4,7 +4,7 @@ The farming station automatically harvest and replants wheat, carrots, potatoes 
 
 |Ingredients|Recipe|
 |-----------|------|
-|7 Seared Bricks <br> 1 Redstone <br> 1 Iron Hoe|![tool_station_recipe](https://i.imgur.com/DygwqoL.png)|
+|7 Steel Blocks <br> 1 Redstone <br> 1 Iron Hoe|![tool_station_recipe](https://i.imgur.com/i4PMOZk.png)|
 
 ## Usage
 After placing a farming station, it immediately starts working.
