@@ -18,8 +18,8 @@ This page contains a list of all active modules in Skymode4.
 |[Solar Panel](Solar-Panel)        |Free energy from the sun|Misode|
 |[Stirling Generator](Stirling-Generator)|Fuel powered energy|Misode|
 |Sweathearts                       |Transfer your health to another player using flowers|The8BitMonkey|
-|[Trapped Signs](http://gamemode4.wikia.com/wiki/Trapped_Signs)|Craft trapped signs which, when right-clicked, give off a redstone signal|Fyid|
 |[Tool Forge](Tool-Forge)          |Craft custom tools and add modifiers|Misode|
+|[Trapped Signs](http://gamemode4.wikia.com/wiki/Trapped_Signs)|Craft trapped signs which, when right-clicked, give off a redstone signal|Fyid|
 |Twerking                          |Bonemeals saplings when you sneak near them|Misode|
 |Vertical Rails                    |Use ladders as vertical minecart tracks|Sparks and Siberian Hat|
 |[Xp Obelisk](Xp-Obelisk)          |Collect xp from a distance|Misode|
