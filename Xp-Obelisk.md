@@ -4,7 +4,7 @@ The xp obelisk is a small block that collects experience around it.
 
 |Ingredients|Recipe|
 |-----------|------|
-|4 Steel Ingots <br> 1 Steel Blocks <br> 2 Glass|![xp_obelisk_recipe](https://i.imgur.com/2Wub9pe.png)|
+|4 Steel Ingots <br> 1 Steel Blocks <br> 2 Glass <br> 1 Copper Ingot|![xp_obelisk_recipe](https://i.imgur.com/56BUkVe.png)|
 
 ## Usage
 
