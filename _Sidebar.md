@@ -7,7 +7,7 @@
 * [Graves](Graves)
 * [Twerking](Twerking)
 * [Wooden Barrel](Barrels)
-
+* [Better Armor Stands](http://gamemode4.wikia.com/wiki/Better_Armour_Stands)
 ### Stone Age
 * [Crusher](Crusher)
 * [Stone Barrel](Barrels)
