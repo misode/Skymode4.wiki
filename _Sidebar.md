@@ -8,6 +8,7 @@
 * [Twerking](Twerking)
 * [Wooden Barrel](Barrels)
 * [Better Armor Stands](http://gamemode4.wikia.com/wiki/Better_Armour_Stands)
+* [Trapped Signs](http://gamemode4.wikia.com/wiki/Trapped_Signs)
 
 ### Stone Age
 * [Crusher](Crusher)
