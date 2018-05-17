@@ -5,6 +5,7 @@ List of people that should be given credit for their work used in this pack. If 
 |Elemend       |Ender hopper module      |       |
 |Fyid          |Trapped Signs module     |[Twitter](https://twitter.com/FyidRants)|
 |Hugman_76     |First person to playtest |[Twitter](https://twitter.com/Hugman_76)|
+|JannisX11     |Blockbench Model Editor  |[Twitter](https://twitter.com/JannisX11) - [Blockbench](http://blockbench.net/)|
 |MadPixel      |Minecraft font           |[Font](https://www.dafont.com/minecrafter.font)|
 |SiberiabHat   |Vertical Rails module    |[Twitter](https://www.youtube.com/siberianhat)|
 |Sparks        |Module making            |[Twitter](https://twitter.com/AccidentalGames) - [Youtube](https://www.youtube.com/user/accidentalgames)|
