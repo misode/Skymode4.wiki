@@ -11,5 +11,6 @@ List of people that should be given credit for their work used in this pack. If 
 |Sparks        |Module making            |[Twitter](https://twitter.com/AccidentalGames) - [Youtube](https://www.youtube.com/user/accidentalgames)|
 |SpiderRobotMan|Heart Canisters module   |[Twitter](https://twitter.com/SpiderRobotMan)|
 |The8BitMonkey |Sweathearts module       |[Twitter](https://twitter.com/The8BitMonkey)|
-|Tryashtar     |Structure converter tool |[Twitter](https://twitter.com/tryashtar)|
+|ToffeeMax     |Helping me with English  |[Twitter](https://twitter.com/tryashtar)|
+|Tryashtar     |Structure converter tool |[Twitter](https://twitter.com/ToffeeMax)|
 |Wilux         |Filter module            |[Youtube](https://www.youtube.com/channel/UCHoXWysCrJ8kI_0gb41wf7g)|
