@@ -33,6 +33,7 @@
 * [Farming Station](Farming-Station)
 * [Energy Cables](Energy-Cables)
 
-### Mythic Age [In Development]
-* [Mythic Core](Mythic-Core)
+### Mystic Age
 * [Mythic Crystals](Mythic-Crystals)
+* [Mythic Core](Mythic-Core)
+* [Mystic Placer](Mystic-Placer)
