@@ -34,6 +34,6 @@
 * [Energy Cables](Energy-Cables)
 
 ### Mystic Age
-* [Mythic Crystals](Mythic-Crystals)
-* [Mythic Core](Mythic-Core)
+* [Mystic Crystals](Mystic-Crystals)
+* [Mystic Core](Mystic-Core)
 * [Mystic Placer](Mystic-Placer)
