@@ -66,7 +66,7 @@ Destroy a crusher by breaking it using a pickaxe or by left-clicking a [wrench](
 ### Any flower
 |Item             |Chance|Amount|
 |-----------------|------|------|
-|[Mystic Crystal](Mystic-Crystal)|5%    |1    |
+|[Mystic Crystal](Mystic-Crystal)|10%   |1    |
 
 ## Technical details
 The crusher uses `orange_glazed_terracotta` as item. When placed it is converted to a hopper and an armor stand with the `crusher` tag is summoned.
