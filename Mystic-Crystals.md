@@ -12,6 +12,9 @@ Mystic crystals are valuable items used to craft other items in the Mystic Age.
 
 ## Usage
 
+### Mystic Crystal
+A mystic crystal is used to craft other mystic crystals and a [mystic core](Mystic-Core).
+
 ### Crystal of Destruction
 Throw a crystal of destruction on a mystic core to turn the core into a [destruction core](Mystic-Core#destruction-core).
 
