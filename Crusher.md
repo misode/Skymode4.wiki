@@ -63,7 +63,7 @@ Destroy a crusher by breaking it using a pickaxe or by left-clicking a [wrench](
 |-----------------|------|------|
 |Coal Dust        |100%  |1-2   |
 
-### Any flower
+### Flower
 |Item             |Chance|Amount|
 |-----------------|------|------|
 |[Mystic Crystal](Mystic-Crystal)|10%   |1    |
