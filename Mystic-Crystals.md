@@ -26,3 +26,6 @@ Throw a crystal of attraction on a mystic core to turn the core into an [attract
 
 ### Crystal of Creation
 Throw a crystal of creation on a mystic core to turn the item into a [mystic placer](Mystic-Placer).
+
+## Technical details
+The base mystic crystal uses `structure_block` as item. All other crystals use a retextured unbreakable diamond sword.
