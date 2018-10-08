@@ -24,7 +24,10 @@ Throw sand on a barrel filled with water. The sand will consume 1 layer of water
 Add cobblestone in a wooden or stone barrel and place a [heat source](#Heat-Source) below the barrel. When 8 items have been added, the cobblestone will slowly convert to hot cobble, and then to lava.
 
 ### Fluids
-Add water or lava by placing them above. Remove it by dropping an empty bucket on top. The bucket will be filled with the corresponding fluid.
+Add water or lava by placing them above. Remove it by dropping an empty bucket on top. The bucket will be filled with the corresponding fluid. A barrel will start to collect water when it is raining.
+
+### Obsidian
+Place water on top of a barrel that is filled with lava to convert the lava into obsidian. Just like with dirt and cobblestone, you can take the obsidian out by left clicking.
 
 ### Ores
 Add iron ore, gold ore, or an [ore chunk](Ore-Chunk) in a seared barrel and place a [heat source](#Heat-Source) below the barrel. The ore will slowly convert to the hot variant, and then to the molten variant. When the metal is in its molten state it can be poured out into another seared barrel or seared casting table using the drain.
