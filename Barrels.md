@@ -4,10 +4,10 @@ Barrels is a complex module that allows the obtaining of multiple basic resource
 
 |Ingredients|Recipe|
 |-----------|------|
-|6 Planks <br> 1 Wooden slab|<img width="300px" alt="wooden_barrel_recipe" src="https://i.imgur.com/KRjNdZb.png">|
-|6 Stone <br> 1 Stone slab|<img width="300px" alt="stone_barrel_recipe" src="https://i.imgur.com/VG6DivG.png">|
-|7 Seared Bricks|<img width="300px" alt="seared_barrel_recipe" src="https://i.imgur.com/ho5i5XV.png">|
-|7 Seared Bricks|<img width="300px" alt="seared_cast_recipe" src="https://i.imgur.com/PTHNzcZ.png">|
+|6 Planks <br> 1 Wooden slab|Wooden Barrel<br><img width="300px" alt="wooden_barrel_recipe" src="https://i.imgur.com/KRjNdZb.png">|
+|6 Stone <br> 1 Stone slab|Stone Barrel<br><img width="300px" alt="stone_barrel_recipe" src="https://i.imgur.com/VG6DivG.png">|
+|7 Seared Bricks|Seared Barrel<br><img width="300px" alt="seared_barrel_recipe" src="https://i.imgur.com/ho5i5XV.png">|
+|7 Seared Bricks|Seared Casting Table<br><img width="300px" alt="seared_cast_recipe" src="https://i.imgur.com/PTHNzcZ.png">|
 
 ## Usage
 To add materials to a barrel, throw them on top. To take items out, left click the top. Depending on the type of barrel and the material currently in it, you are able to add certain items or remove them. Some items can also be taken out using a hopper.
