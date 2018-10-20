@@ -4,4 +4,13 @@ Skymode4 is a project started by [misode](https://twitter.com/misoloo) in 2017. 
 
 <div align="center"><img alt="skymode4_logo" src ="https://i.imgur.com/KDAfc0e.png" /></div>
 
+### Installation
+* Download the latest data pack and resource pack [here](https://github.com/misode/Skymode4/releases)
+* Create a new superflat world with as custom preset `minecraft:air`
+* Leave the world when you join
+* Place the resource pack inside `/.minecraft/resourcepacks/`
+* Place the data pack inside `/.minecraft/saves/(your world)/datapacks/`
+* Move the `.Skymode4` resource pack to the selected resource packs
+* Reopen the world. Done! All new players that join will be put in the correct gamemode and be teleported to the spawn island
+
 <div align="center"><img alt="skymode4_islands" src ="https://i.imgur.com/AmLA7VV.png" /></div>
