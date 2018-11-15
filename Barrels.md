@@ -41,8 +41,8 @@ Throw a stone tool part on a seared casting table. It will now display the tool 
 ## Technical details
 The wooden barrel uses `white_glazed_terracotta` as item, the stone barrel `magenta_glazed_terracotta`, the seared barrel `light_blue_glazed_terracotta` and the seared casting table `yellow_glazed_terracotta`. When placed it is converted to a barrier block and an armor stand with the `barrel` tag is summoned. Every barrel type also has its own tag: `barrelWooden`, `barrelStone`, `barrelSeared` and `barrelCast`
 
-|Clocks                          |20Hz  |1.25Hz|
-|--------------------------------|------|------|
-|Commands run                    |1     |13    |
-|Commands run per barrel (idle)  |+14   |+22   |
-|Commands run per barrel (active)|+14   |+42   |
+|Clocks                         |20Hz  |1.25Hz|
+|-------------------------------|------|------|
+|Commands run                   |1     |13    |
+|Commands run per barrel        |+14   |+22   |
+|Commands run per active barrel |+14   |+42   |
